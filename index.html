@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+<meta name ="author" content = "Nashath Sara">
+<meta name="description" content ="This page contains all the things Iam learning how to
+ create as I learn HTML.">
+
+<title> My first web page</title>
+<link rel="icon" href="html5.png" type="image/x-icon">
+<link rel="stylesheet" href="main.css" type="text/css">
+
+</head>
+<body>
+    <header>
+    <h1> Hello world</h1>
+
+<hr>
+
+<main>
+
+<nav aria-label="primary-navigation">
+<ul>
+    <li>
+         <a href="#html"> Learning HTML</a>
+    </li>
+    <li> 
+        <a href="#vacation"> Planning a Vacation</a>
+    </li>
+
+    <li> 
+        <a href="#contact"> Contact Me</a>
+    </li>
+</ul>
+</nav>
+</header>
+
+<hr>
+
+<article id="html" >
+    
+
+
+    <h2>Iam ready to learn HTML</h2>
+    <p> This is my first web page</p>
+
+<section>
+<h3>HTML5</h3>
+<img src="img/img3.jpg" alt="Random pic on learning html"
+ title=" I'm learning html" width="300" height="300">
+
+ <figure>
+
+<figcaption>A simple demonstration of showing creativity</figcaption>
+<p>
+
+<code>
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+</code>
+
+</p>
+ </figure>
+</section>
+
+<section>
+    <h3>My daily schedule</h3>
+    <p> Let me tell how:</p>
+(The abbr tag is used to give the abbriviation of the some letters.
+Also the &nbsp; give some space infront of the text.)
+<ol>
+    
+    <li>...I learn more about web development. </li>
+    <li>...I plan out my schedule.</li>
+    <li>...I uses resources from <abbr title="Mozila Developer Network"> 
+        <a href="https://developer.mozilla.org/"> MDN </a></abbr> </li>
+</ol>
+<aside>
+<details>
+<summary>Guess the number of hours I
+    code per day</summary>
+<p><mark>I start at 9am and I write
+    code for 3 hours every morning.</mark>
+</p>
+</details>
+</aside>
+<br>
+
+<table>
+
+<caption>My Daily Schedule</caption>
+<thead>
+<tr>
+    <th>&nbsp;</th>
+    <th scope="col">Time</th>
+    <th scope="col">Activity</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <th scope="row">Morning</th>
+    <td>
+        <time datetime="08:00">8am</time>
+        - <time datetime="11:00">11am</time>
+    </td>
+    <td>Write Code</td>
+</tr>
+
+<tr>
+    <th scope="row">Break</th>
+    <td>
+        <time datetime="11:00">11am</time>
+        - <time datetime="12:00">12pm</time>
+    </td>
+    <td>Eat Lunch</td>
+</tr>
+
+<tr>
+    <th scope="row">Aftrenoon</th>
+    <td>
+        <time datetime="12:00">12pm</time>
+        - <time datetime="17:00">5pm</time>
+    </td>
+    <td>Study for Other Courses</td>
+</tr>
+<tr>
+    <th scope="row">Evening</th>
+    <td rowspan="2">All other times</td>
+    <td>Free time</td>
+</tr>
+<tr>
+    <th scope="row">Night</th>
+    <td>Sleep</td>
+</tr>
+</tbody>
+
+<tfoot>
+    <tr>
+        <td colspan="3" And thats what 
+        I do everyday,5 days a week.
+        Just eat, sleep, and code.. and recharge!></td>
+    </tr>
+</tfoot>
+
+
+</table>
+
+
+
+
+</section>
+</article>
+
+<hr>
+
+
+<article id="vacation">
+
+<h2>Iam also plannig a vacation</h2>
+
+<ul>
+<li><p> I've been working hard <em>for a better walkthrough. </em></p></li>
+<li><p> Let's wait for the results.</p>
+
+<section>
+<h3> So first we are learning html</h3>
+
+<p>so I use free youtube tutorials as a learning material</p>
+
+    <figure>
+    <img src="img/image1.jpg" alt="Beautiful Scenary" title="I like to see
+    such scenaries by my own. "
+        width="275" height="183" loading="lazy">
+
+        <figcaption>
+        A beautiful scenary
+        </figcaption>
+
+    </figure>
+
+
+<p>East or west home is the best.</p>
+<address>211/A, <br> Marikkar street, Periya kudiyiruppu,<br>Kalpitiya. </address>
+
+<figure>
+<img src="img/img2.jpg" alt=" Flowers blossoms" title="it's spring somewhere!"
+width="275" height="183" loading="lazy">
+
+<figcaption> A spring season image</figcaption>
+
+</figure>
+
+
+</li>
+</ul>
+</section>
+
+
+<!--TODO: add some tips for self learning-->
+<section>
+<h3> Mistakes to be avoided</h3>
+<dl>
+<dt>Willing for early success</dt>
+<dd> practising gratitude for small wins.</dd>
+
+<dt>Unfinishing matters</dt>
+<dd> <strong> Consistency </strong>is the key.</dd>
+
+<dt>frustrations & stress</dt>
+<dd> focusing on journey rather than the destinations.</dd>
+
+
+</dl>
+</section>
+
+<em> The emphasize element is used to italisize the text</em>
+
+</article>
+<hr>
+
+<article id="Contact">
+    <h2>Contact Me</h2>
+    <p>I'd really like to hear from you.</p>
+
+    <form action="http://httpbin.org/get"
+    method="get">
+
+    <fieldset>
+        <legend>Personal Info</legend>
+
+    <p>
+    <lable for="firstName"> First Name:</lable>
+    <input type="text" name="firstName" id="firstName"
+    placeholder="Janne" autocomplete="on" required autofocus>
+    </p>
+
+    <p>    
+    <lable for=" lastname"> Last Name:</lable>
+    <input type="text" name="lastName" id="lastname"
+    placeholder="Doe" autocomplete="on" required>
+    </p>
+
+    <p>    
+    <lable for="password">password:</lable>
+    <input type="password" name="password" id="password"
+    placeholder="Your secret" required>
+   </p>
+
+   <p>    
+    <lable for="phone">Phone:</lable>
+    <input type="tel" name="phone" id="phone"
+    placeholder="5555555555" 
+    pattern="[0-9] {3} [0-9] {3} [0-9] {3}"
+    required>
+ </p>
+  <p>    
+    <lable for="decade">Favourite Decade:</lable>
+    <input type="tel" name="decade" id="decade"
+    min="1950" max="2020" step="10" value="1980">
+</p>
+ <p>
+    <label for="coffee">Favourite Coffee</label>
+    <select name="coffee" id="coffee" mulptiple size="5">
+    
+<optgroup lable="Coffees">
+    <option value="regular coffee">Regular Coffee</option>
+    <option value="iced coffee">Iced Coffee</option>
+</optgroup>
+<optgroup label="Espresso Drinks">
+    <option value="latte" selected>Latte</option>
+    <option value="cappuccino">cappuccino</option>
+    <option value="cortado">Cortado</option>
+    <option value="americano">Americano</option>
+    <option value="other">Other</option>
+</optgroup>
+</select>
+</p>
+
+<!-- <p>
+    <label for="coffee">Favourite Coffee</label>
+    <select name="coffee" id="coffee" mulptiple size="5">
+    
+<optgroup lable="Coffees">
+    <option value="regular coffee">Regular Coffee</option>
+    <option value="iced coffee">Iced Coffee</option>
+</optgroup>
+<optgroup label="Espresso Drinks">
+    <option value="latte" selected>Latte</option>
+    <option value="cappuccino">cappuccino</option>
+    <option value="cortado">Cortado</option>
+    <option value="americano">Americano</option>
+    <option value="other">Other</option>
+</optgroup>
+</select>
+</p> -->
+</fieldset>
+<br>
+    <fieldset>
+    <legend>What is your favourite food?</legend>
+    <p>
+        <input type="radio" name="food" id="tacos" value="tacos">
+        <label for="tacos">Tacos </label>
+    </p>
+    <p>
+        <input type="radio" name="food" id="pizza" value="pizza">
+        <label for="pizza">Pizza </label>
+    </p>
+    <p>
+        <input type="radio" name="food" id="other" value="other">
+        <label for="other">Other</label>
+    </p>
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend>Do you have pets?</legend>
+        <p>
+            <input type="checkbox" name="dog" id="dog" value="dog">
+            <label for="dog">Dog </label>
+        </p>
+        <p>
+            <input type="checkbox" name="cat" id="cat" value="cat">
+            <label for="cat">Cat </label>
+        </p>
+        <p>
+            <input type="checkbox" name="fish" id="fish" value="fish">
+            <label for="fish">Fish</label>
+        </p>
+        <p>
+            <input type="checkbox" name="other" id="other" value="other">
+            <label for="other">Other</label>
+        </p>
+    </fieldset>  
+    <br>
+
+    <fieldset>
+        <legend>Send me a note</legend>
+        <label for="message">Your Message </label>
+        <br>
+        <textarea name="message" id="message" cols="30" rows="10"
+        placeholder="Type Your Message Here"></textarea>
+    </fieldset>
+    <br>
+    <button type="submit">Submit </button>
+    <buttont type="submit" formaction="http://httpbin.org/post" 
+    formmethod="post">  </button>
+    <button reset>Reset</button>
+</article>
+
+ 
+</main>
+
+<hr>
+<footer>
+    <p>
+
+&lt;&lt;&lt; &copy;<a href="about.html">Nashath Sara</a>  &gt;&gt;&gt;
+</p>
+<p>
+
+   <a href="#"> Back to Top</a>
+
+</p>
+
+</footer>
+</body>
+
+
+
+</html> 
